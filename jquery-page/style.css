@@ -1,0 +1,33 @@
+body {
+    background-color: lightblue;
+    font-size: 20px;
+}
+botton {
+    background-color: blue;
+    color: white;
+    padding: 10px;
+    font-size: 20px;
+    margin: 10px;
+}
+.p1, .p2{
+    background-color: bisque;
+    padding: 20px;
+    font-size: 30px;   
+    margin: 20px;
+}
+
+.animate{
+    background-color: blueviolet;
+    width: 100px;
+    height: 80px;
+    padding: 20px;
+    margin: 10px;
+    font-size: 20px; 
+    position: absolute;           
+}
+
+.test , .font{
+    background-color: red;
+    
+    font-size: 30px;
+}

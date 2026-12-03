@@ -1,0 +1,135 @@
+body {
+  margin: 0px;
+  font-family: "Roboto Condensed", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  
+}
+.header {
+  background-color: #0000ff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 50px;
+}
+.logo {
+  width: 100px;
+}
+.header-link a {
+  color: white;
+  padding: 5px 15px;
+  text-decoration: none;
+  border-radius: 15px;
+}
+.header-link a:hover {
+  background-color: #2386fe;
+}
+.header-link button {
+  background-color: #e1605d;
+  color: white;
+  padding: 5px 15px;
+  border-radius: 15px;
+  border: none;
+}
+.landing {
+  background-color: #0000ff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 0px 0px 50px 50px;
+  padding: 25px 50px;
+  color: white;
+}
+.landing div .land_paragraph {
+  color: black;
+}
+.landing input {
+  outline: none;
+  height: 30px;
+  border-radius: 50px;
+  border: none;
+  padding: 0px 10px;
+}
+.landing button {
+  background-color: #e1605d;
+  color: white;
+  padding: 5px 15px;
+  border-radius: 15px;
+  border: none;
+  position: absolute;
+  left: 200px;
+  height: 30px;
+}
+.landing img {
+  width: 250px;
+  border-radius: 10px;
+}
+.trend {
+  padding: 25px 50px;
+  
+}
+.trend span {
+  color: red;
+}
+.trend .trend1 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: -15px;
+}
+.trend .btn {
+  background-color: #e1605d;
+  color: white;
+  padding: 5px 15px;
+  border-radius: 15px;
+  border: none;
+  position: absolute;
+  right: 70px;
+  height: 30px;
+}
+.trend-card {
+  /* width: 300px; */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+.card_info {
+  background-color: rgb(248, 248, 238);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px 25px;
+}
+.card_info img {
+  width: 50px;
+}
+
+.trend-card .card {
+  width: 250px;
+  border-radius: 10px;
+}
+.card .img-card {
+  
+  width: 250px;
+  border-radius: 10px 10px 0px 0px;
+}
+.top-gams {
+  background-color: rgb(249, 249, 242);
+  align-items: center;
+  border-radius: 50px 50px 0px 0px;
+  padding: 25px 50px;
+  margin-top: 50px;
+  
+}
+
+.top-gams .top1 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 0px 0px 50px 50px;
+  margin-top: -15px;
+  
+}
+
