@@ -1,0 +1,21 @@
+import React,{Component} from "react";
+class Items extends Component{
+    render(){
+        const {items} = this.props;
+        const theiIems= items.map((item)=>{
+            return(
+                <div key={item.id}>
+                <p>{item.id}</p>
+                <p>{item.name}</p>
+                <p>{item.age}</p>
+                </div>
+            )
+        })    
+        return(
+            <div>
+                {theiIems}
+            </div>
+        );
+    }
+}
+export default Items;

@@ -1,0 +1,36 @@
+/* .head{
+  background: rgb(108, 94, 229);
+  text-align: center;
+  display: flex;
+  justify-content: center;
+}
+
+.post{
+  margin: 25px;
+  border: solid teal 5px;
+}
+
+
+ */
+ .home{
+  
+  display: flex;
+  justify-content: center;
+}   
+.par-cont{
+  display: flex;
+  width: 60%;
+}
+ .cont{
+  width: 70%;
+  
+ }
+ 
+.stylboto{
+  text-align: center;
+  border: solid teal 5px;
+  margin: 25px;
+  width: 30%;
+ height: fit-content;
+}
+

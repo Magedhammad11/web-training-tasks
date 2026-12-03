@@ -1,0 +1,12 @@
+{
+  "files": {
+    "main.css": "/web-training-tasks/react-demos/course-list/static/css/main.2c5d9a56.css",
+    "main.js": "/web-training-tasks/react-demos/course-list/static/js/main.723e48c1.js",
+    "static/js/206.b4518e1e.chunk.js": "/web-training-tasks/react-demos/course-list/static/js/206.b4518e1e.chunk.js",
+    "index.html": "/web-training-tasks/react-demos/course-list/index.html"
+  },
+  "entrypoints": [
+    "static/css/main.2c5d9a56.css",
+    "static/js/main.723e48c1.js"
+  ]
+}
